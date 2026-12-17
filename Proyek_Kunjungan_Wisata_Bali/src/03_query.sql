@@ -1,1 +1,0 @@
--- Tambahkan query untuk memeriksa isi tabel dan kualitas data.

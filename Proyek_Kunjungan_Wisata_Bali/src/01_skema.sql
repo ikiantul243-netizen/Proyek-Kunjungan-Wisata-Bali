@@ -1,3 +1,0 @@
--- Buat tabel sesuai struktur kolom dataset final.
--- Contoh:
--- CREATE TABLE transaksi_wisata (...);

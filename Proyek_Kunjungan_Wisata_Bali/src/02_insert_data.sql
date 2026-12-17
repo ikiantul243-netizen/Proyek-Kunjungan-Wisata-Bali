@@ -1,1 +1,0 @@
--- Perintah INSERT dapat ditambahkan setelah skema tabel ditetapkan.
