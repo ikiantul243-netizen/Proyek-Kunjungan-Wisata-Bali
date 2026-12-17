@@ -7,18 +7,18 @@ Repository ini digunakan untuk mengelola proses pengolahan data kunjungan wisata
 ```text
 Proyek_Kunjungan_Wisata_Bali/
 ├── data/
-│   ├── raw/          # Data asli; jangan ditimpa atau diubah
-│   ├── interim/      # Hasil pembersihan data
-│   ├── processed/    # Hasil transformasi dan agregasi
-│   └── final/        # Dataset akhir dan database SQLite
-├── docs/             # Dokumentasi dan ERD
-├── src/              # Skrip SQL
-├── notebooks/        # Notebook pengolahan data
-├── reports/figures/  # Grafik dan visualisasi
-├── logs/             # Catatan proses
-├── README.md
-├── requirements.txt
-└── .gitignore
+│   ├── raw/          transaksi_wisata_raw_2026-12-11.csv   (69 baris, kotor, READ-ONLY)
+│   │                 transaksi_wisata_raw_2026-12-11.provenance.json
+│   │                 event_budaya_latihan.csv              (data latihan)
+│   ├── interim/      ← diisi 08_cleaning
+│   ├── processed/    ← diisi 09_transformasi
+│   └── final/        ← diisi 10_dataset_final dan 11_sqlite
+├── docs/             erd_contoh.png (+ dokumentasi yang dibuat notebook)
+├── src/              01_skema.sql … 04_query_analitik.sql
+├── notebooks/        08_cleaning → 09_transformasi → 10_dataset_final → 11_sqlite
+├── reports/figures/
+└── logs/
+
 ```
 
 ## Urutan Pengerjaan
